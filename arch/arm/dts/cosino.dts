@@ -19,6 +19,8 @@
 	compatible = "atmel,at91sam9g35ek", "atmel,at91sam9x5ek", "atmel,at91sam9x5", "atmel,at91sam9";
 	chosen {
         	bootargs = "console=ttyS0,115200 root=/dev/mmcblk0p2 rootwait rw earlyprintk";
+		bootph-all;
+		stdout-path = "serial0:115200n8";
 	};
 
 	ahb {
