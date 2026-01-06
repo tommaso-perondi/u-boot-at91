@@ -1,0 +1,12 @@
+if TARGET_COSINO
+
+config SYS_BOARD
+	default "cosino"
+
+config SYS_VENDOR
+	default "hce"
+
+config SYS_CONFIG_NAME
+	default "cosino"
+
+endif
